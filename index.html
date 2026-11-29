@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBMS Learning Hub - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Database Management Learning Website</h1>
+        <p>Simple Study Portal for B.Tech I Year (Web Technology Lab - 30261107)</p>
+    </header>
+
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html" class="active">Home &amp; Concepts</a></li>
+            <li><a href="sql.html">SQL Fundamentals</a></li>
+            <li><a href="keys.html">Keys in DBMS</a></li>
+            <li><a href="normalization.html">Normalization</a></li>
+            <li><a href="quiz.html">Quiz &amp; Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>1. What is a Database Management System (DBMS)?</h2>
+            <p>
+                A <strong>Database</strong> is an organized collection of related data stored electronically.
+                A <strong>DBMS (Database Management System)</strong> is software that helps users create,
+                store, update, and retrieve data easily and safely. Examples include MySQL, Oracle, PostgreSQL, and SQLite.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>2. Key Advantages of DBMS</h2>
+            <ul>
+                <li><strong>Reduced Data Redundancy:</strong> Avoids storing duplicate copies of the same data.</li>
+                <li><strong>Data Consistency:</strong> Updating data in one place keeps records accurate everywhere.</li>
+                <li><strong>Data Security:</strong> Only authorized users can access or modify sensitive data.</li>
+                <li><strong>Easy Backup and Recovery:</strong> Protects data from accidental loss or system crashes.</li>
+                <li><strong>Multi-user Access:</strong> Multiple users can work with the database at the same time.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>3. File System vs DBMS</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Traditional File System</th>
+                        <th>DBMS</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Data Redundancy</td>
+                        <td>High (same data repeated in many files)</td>
+                        <td>Low (centralized storage)</td>
+                    </tr>
+                    <tr>
+                        <td>Data Security</td>
+                        <td>Very basic file permissions</td>
+                        <td>Strong user roles and access control</td>
+                    </tr>
+                    <tr>
+                        <td>Data Searching</td>
+                        <td>Slow, requires custom programs</td>
+                        <td>Fast using SQL queries</td>
+                    </tr>
+                    <tr>
+                        <td>Backup &amp; Recovery</td>
+                        <td>Manual and difficult</td>
+                        <td>Automatic and reliable</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>4. Structured Syllabus Data (XML Integration)</h2>
+            <p>
+                Below you can view our structured course modules stored in a well-formed
+                <a href="topics.xml" target="_blank">topics.xml</a> file. Click the button to load and display the XML data using JavaScript.
+            </p>
+            <button type="button" class="btn" onclick="loadXMLTopics()">Load Topics from XML</button>
+            <div id="xml-output" class="output-box">
+                <p class="muted-text">Click the button above to read data from topics.xml.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>5. Quick Navigation</h2>
+            <div class="flex-cards">
+                <article class="mini-card">
+                    <h3>SQL Fundamentals</h3>
+                    <p>Learn DDL, DML, and DQL commands with syntax.</p>
+                    <a href="sql.html" class="btn-link">Go to SQL &rarr;</a>
+                </article>
+                <article class="mini-card">
+                    <h3>Keys in DBMS</h3>
+                    <p>Understand Primary, Foreign, Candidate, and Super keys.</p>
+                    <a href="keys.html" class="btn-link">Go to Keys &rarr;</a>
+                </article>
+                <article class="mini-card">
+                    <h3>Normalization</h3>
+                    <p>Step-by-step guide to 1NF, 2NF, 3NF, and BCNF.</p>
+                    <a href="normalization.html" class="btn-link">Go to Normalization &rarr;</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by <strong>Prakhar Pradyumn Harne</strong> (Roll No: BTCB26O1047) | B.Tech CSBS I Year, I Sem</p>
+        <p>Web Technology Lab (30261107) | MITS Gwalior</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

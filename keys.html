@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBMS Learning Hub - Keys in DBMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Database Management Learning Website</h1>
+        <p>Keys in DBMS: Uniquely Identifying &amp; Linking Records</p>
+    </header>
+
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Home &amp; Concepts</a></li>
+            <li><a href="sql.html">SQL Fundamentals</a></li>
+            <li><a href="keys.html" class="active">Keys in DBMS</a></li>
+            <li><a href="normalization.html">Normalization</a></li>
+            <li><a href="quiz.html">Quiz &amp; Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>1. Why Do We Need Keys?</h2>
+            <p>
+                A <strong>Key</strong> is an attribute (or a set of attributes) that helps us uniquely identify
+                a row (tuple) in a table. Keys also help connect two different tables together.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>2. Types of Keys in DBMS</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Key Type</th>
+                        <th>Description</th>
+                        <th>Example</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Super Key</strong></td>
+                        <td>Any set of columns that uniquely identifies a row.</td>
+                        <td><code>{Roll_No}</code> or <code>{Roll_No, Name}</code></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Candidate Key</strong></td>
+                        <td>Minimal super key with no extra columns.</td>
+                        <td><code>{Roll_No}</code> or <code>{Email}</code></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Primary Key</strong></td>
+                        <td>Main candidate key chosen to identify rows; cannot be NULL.</td>
+                        <td><code>Roll_No</code></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Foreign Key</strong></td>
+                        <td>A column that links to the Primary Key of another table.</td>
+                        <td><code>Dept_ID</code> in Student table</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Composite Key</strong></td>
+                        <td>A primary key made by combining two or more columns.</td>
+                        <td><code>{Student_ID, Course_ID}</code></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>3. Sample Student Table</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll_No (Primary Key)</th>
+                        <th>Name</th>
+                        <th>Email (Candidate Key)</th>
+                        <th>Dept_ID (Foreign Key)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Aarav</td>
+                        <td>aarav@mits.ac.in</td>
+                        <td>D01</td>
+                    </tr>
+                    <tr>
+                        <td>102</td>
+                        <td>Diya</td>
+                        <td>diya@mits.ac.in</td>
+                        <td>D02</td>
+                    </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>Rohan</td>
+                        <td>rohan@mits.ac.in</td>
+                        <td>D01</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <button type="button" id="keysBtn" class="btn" onclick="toggleExample('keysExample', 'keysBtn')">Show SQL Example</button>
+            <div id="keysExample" class="output-box hidden-box">
+                <p><strong>SQL Code to Create Primary &amp; Foreign Key:</strong></p>
+                <pre><code>CREATE TABLE Student (
+    Roll_No INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Email VARCHAR(50) UNIQUE,
+    Dept_ID VARCHAR(10),
+    FOREIGN KEY (Dept_ID) REFERENCES Department(Dept_ID)
+);</code></pre>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by <strong>Prakhar Pradyumn Harne</strong> (Roll No: BTCB26O1047) | B.Tech CSBS I Year, I Sem</p>
+        <p>Web Technology Lab (30261107) | MITS Gwalior</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

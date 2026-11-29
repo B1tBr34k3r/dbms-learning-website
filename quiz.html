@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBMS Learning Hub - Quiz &amp; Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Database Management Learning Website</h1>
+        <p>Test Your Knowledge &amp; Submit Feedback</p>
+    </header>
+
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Home &amp; Concepts</a></li>
+            <li><a href="sql.html">SQL Fundamentals</a></li>
+            <li><a href="keys.html">Keys in DBMS</a></li>
+            <li><a href="normalization.html">Normalization</a></li>
+            <li><a href="quiz.html" class="active">Quiz &amp; Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>1. Quick DBMS Quiz (5 Questions)</h2>
+            <form id="quizForm">
+                <div class="quiz-question">
+                    <p><strong>Q1. Which SQL command is used to retrieve data from a database?</strong></p>
+                    <label><input type="radio" name="q1" value="a"> INSERT</label><br>
+                    <label><input type="radio" name="q1" value="b"> SELECT</label><br>
+                    <label><input type="radio" name="q1" value="c"> DROP</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>Q2. Which key uniquely identifies every row in a table and cannot be NULL?</strong></p>
+                    <label><input type="radio" name="q2" value="a"> Foreign Key</label><br>
+                    <label><input type="radio" name="q2" value="b"> Primary Key</label><br>
+                    <label><input type="radio" name="q2" value="c"> Duplicate Key</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>Q3. In 1NF (First Normal Form), every table cell must contain:</strong></p>
+                    <label><input type="radio" name="q3" value="a"> Atomic (single) values</label><br>
+                    <label><input type="radio" name="q3" value="b"> Multiple lists</label><br>
+                    <label><input type="radio" name="q3" value="c"> Only numbers</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>Q4. Which SQL category does the CREATE command belong to?</strong></p>
+                    <label><input type="radio" name="q4" value="a"> DML</label><br>
+                    <label><input type="radio" name="q4" value="b"> DCL</label><br>
+                    <label><input type="radio" name="q4" value="c"> DDL</label>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>Q5. A Foreign Key is used to:</strong></p>
+                    <label><input type="radio" name="q5" value="a"> Delete a database</label><br>
+                    <label><input type="radio" name="q5" value="b"> Link two tables together</label><br>
+                    <label><input type="radio" name="q5" value="c"> Style a webpage</label>
+                </div>
+
+                <button type="button" class="btn" onclick="checkQuiz()">Submit Quiz</button>
+                <button type="reset" class="btn btn-secondary" onclick="resetQuiz()">Reset</button>
+            </form>
+
+            <div id="quizResult" class="output-box">
+                <p class="muted-text">Select your answers and click "Submit Quiz" to see your score.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>2. Student Doubt &amp; Feedback Form</h2>
+            <form id="feedbackForm" onsubmit="return validateForm()">
+                <div class="form-group">
+                    <label for="studentName">Full Name:</label>
+                    <input type="text" id="studentName" placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label for="rollNo">Roll Number:</label>
+                    <input type="text" id="rollNo" placeholder="e.g. BTCB26O1047">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="text" id="email" placeholder="e.g. student@mits.ac.in">
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">Select Topic:</label>
+                    <select id="topic">
+                        <option value="DBMS Concepts">DBMS Concepts</option>
+                        <option value="SQL Fundamentals">SQL Fundamentals</option>
+                        <option value="Keys in DBMS">Keys in DBMS</option>
+                        <option value="Normalization">Normalization</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Doubt or Feedback:</label>
+                    <textarea id="message" rows="4" placeholder="Write your question or feedback here..."></textarea>
+                </div>
+
+                <button type="submit" class="btn">Submit Feedback</button>
+            </form>
+
+            <div id="formMessage" class="output-box"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by <strong>Prakhar Pradyumn Harne</strong> (Roll No: BTCB26O1047) | B.Tech CSBS I Year, I Sem</p>
+        <p>Web Technology Lab (30261107) | MITS Gwalior</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE dbms_syllabus [
+    <!ELEMENT dbms_syllabus (module+)>
+    <!ELEMENT module (title, description, key_concepts, difficulty)>
+    <!ATTLIST module id ID #REQUIRED>
+    <!ATTLIST module page CDATA #REQUIRED>
+    <!ELEMENT title (#PCDATA)>
+    <!ELEMENT description (#PCDATA)>
+    <!ELEMENT key_concepts (#PCDATA)>
+    <!ELEMENT difficulty (#PCDATA)>
+]>
+<dbms_syllabus>
+    <module id="M1" page="index.html">
+        <title>Database Concepts</title>
+        <description>Introduction to DBMS, advantages, and comparison with traditional file systems.</description>
+        <key_concepts>Data, Information, DBMS, Redundancy, Consistency</key_concepts>
+        <difficulty>Beginner</difficulty>
+    </module>
+
+    <module id="M2" page="sql.html">
+        <title>SQL Fundamentals</title>
+        <description>Core SQL commands divided into DDL, DML, DQL, and DCL categories.</description>
+        <key_concepts>CREATE, INSERT, UPDATE, DELETE, SELECT, GRANT</key_concepts>
+        <difficulty>Beginner</difficulty>
+    </module>
+
+    <module id="M3" page="keys.html">
+        <title>Keys in DBMS</title>
+        <description>Attributes used to uniquely identify rows and build relationships between tables.</description>
+        <key_concepts>Primary Key, Foreign Key, Candidate Key, Super Key, Composite Key</key_concepts>
+        <difficulty>Intermediate</difficulty>
+    </module>
+
+    <module id="M4" page="normalization.html">
+        <title>Normalization</title>
+        <description>Organizing database tables to minimize redundancy and dependency anomalies.</description>
+        <key_concepts>1NF, 2NF, 3NF, BCNF, Atomic Values</key_concepts>
+        <difficulty>Intermediate</difficulty>
+    </module>
+
+    <module id="M5" page="quiz.html">
+        <title>DBMS Quiz and Feedback</title>
+        <description>Interactive assessment and student feedback form with validation.</description>
+        <key_concepts>MCQs, Score Calculation, Form Validation</key_concepts>
+        <difficulty>Beginner</difficulty>
+    </module>
+</dbms_syllabus>

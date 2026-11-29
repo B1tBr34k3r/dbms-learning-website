@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBMS Learning Hub - Normalization</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Database Management Learning Website</h1>
+        <p>Normalization: Removing Redundancy &amp; Anomalies</p>
+    </header>
+
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Home &amp; Concepts</a></li>
+            <li><a href="sql.html">SQL Fundamentals</a></li>
+            <li><a href="keys.html">Keys in DBMS</a></li>
+            <li><a href="normalization.html" class="active">Normalization</a></li>
+            <li><a href="quiz.html">Quiz &amp; Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>1. What is Normalization?</h2>
+            <p>
+                <strong>Normalization</strong> is the process of organizing tables in a database to
+                reduce duplicate data (redundancy) and avoid insertion, update, and deletion anomalies.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>2. Normal Forms (1NF to BCNF)</h2>
+            <ul>
+                <li><strong>1NF (First Normal Form):</strong> Every cell must hold a single (atomic) value; no repeating groups.</li>
+                <li><strong>2NF (Second Normal Form):</strong> Must be in 1NF and have no partial dependency on a composite key.</li>
+                <li><strong>3NF (Third Normal Form):</strong> Must be in 2NF and have no transitive dependency (non-key depending on another non-key).</li>
+                <li><strong>BCNF (Boyce-Codd Normal Form):</strong> Stronger version of 3NF where every determinant is a candidate key.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>3. Example: Converting Unnormalized Table to 1NF</h2>
+            <p><strong>Before 1NF (Multiple phone numbers in one cell):</strong></p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student_ID</th>
+                        <th>Name</th>
+                        <th>Phone_Numbers</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Prakhar</td>
+                        <td>9876543210, 9123456789</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Neha</td>
+                        <td>9988776655</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <button type="button" id="normBtn" class="btn" onclick="toggleExample('normExample', 'normBtn')">Show 1NF Solution</button>
+
+            <div id="normExample" class="output-box hidden-box">
+                <p><strong>After 1NF (Each cell has only one atomic value):</strong></p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student_ID</th>
+                            <th>Name</th>
+                            <th>Phone_Number</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Prakhar</td>
+                            <td>9876543210</td>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>Prakhar</td>
+                            <td>9123456789</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Neha</td>
+                            <td>9988776655</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by <strong>Prakhar Pradyumn Harne</strong> (Roll No: BTCB26O1047) | B.Tech CSBS I Year, I Sem</p>
+        <p>Web Technology Lab (30261107) | MITS Gwalior</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

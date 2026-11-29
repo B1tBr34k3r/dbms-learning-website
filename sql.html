@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBMS Learning Hub - SQL Fundamentals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Database Management Learning Website</h1>
+        <p>SQL Fundamentals: Commands, Categories &amp; Examples</p>
+    </header>
+
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Home &amp; Concepts</a></li>
+            <li><a href="sql.html" class="active">SQL Fundamentals</a></li>
+            <li><a href="keys.html">Keys in DBMS</a></li>
+            <li><a href="normalization.html">Normalization</a></li>
+            <li><a href="quiz.html">Quiz &amp; Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>1. What is SQL?</h2>
+            <p>
+                <strong>SQL (Structured Query Language)</strong> is the standard language used to communicate
+                with relational databases. It allows us to create tables, insert records, update values,
+                delete data, and search information.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>2. Categories of SQL Commands</h2>
+            <ol>
+                <li><strong>DDL (Data Definition Language):</strong> Defines table structure (CREATE, ALTER, DROP).</li>
+                <li><strong>DML (Data Manipulation Language):</strong> Modifies data inside tables (INSERT, UPDATE, DELETE).</li>
+                <li><strong>DQL (Data Query Language):</strong> Fetches data from tables (SELECT).</li>
+                <li><strong>DCL (Data Control Language):</strong> Controls user permissions (GRANT, REVOKE).</li>
+            </ol>
+        </section>
+
+        <section class="card">
+            <h2>3. Common SQL Commands Reference</h2>
+            <p>Type a command name or category (for example: <code>DDL</code>, <code>SELECT</code>, or <code>INSERT</code>) to filter the table:</p>
+
+            <label for="sqlSearch"><strong>Search SQL Command:</strong></label>
+            <input type="text" id="sqlSearch" class="search-input" placeholder="Search command or type..." onkeyup="filterSQL()">
+
+            <table id="sqlTable">
+                <thead>
+                    <tr>
+                        <th>Command</th>
+                        <th>Category</th>
+                        <th>Purpose</th>
+                        <th>Example</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>CREATE</code></td>
+                        <td>DDL</td>
+                        <td>Creates a new table or database</td>
+                        <td><code>CREATE TABLE Student (id INT, name VARCHAR(50));</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>ALTER</code></td>
+                        <td>DDL</td>
+                        <td>Modifies an existing table structure</td>
+                        <td><code>ALTER TABLE Student ADD age INT;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>DROP</code></td>
+                        <td>DDL</td>
+                        <td>Deletes an entire table permanently</td>
+                        <td><code>DROP TABLE Student;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>INSERT</code></td>
+                        <td>DML</td>
+                        <td>Adds a new row into a table</td>
+                        <td><code>INSERT INTO Student VALUES (1, 'Prakhar');</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>UPDATE</code></td>
+                        <td>DML</td>
+                        <td>Changes existing data in a table</td>
+                        <td><code>UPDATE Student SET name='Aman' WHERE id=1;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>DELETE</code></td>
+                        <td>DML</td>
+                        <td>Removes specific rows from a table</td>
+                        <td><code>DELETE FROM Student WHERE id=1;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>SELECT</code></td>
+                        <td>DQL</td>
+                        <td>Retrieves data from one or more tables</td>
+                        <td><code>SELECT * FROM Student;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>GRANT</code></td>
+                        <td>DCL</td>
+                        <td>Gives access rights to a user</td>
+                        <td><code>GRANT SELECT ON Student TO user1;</code></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by <strong>Prakhar Pradyumn Harne</strong> (Roll No: BTCB26O1047) | B.Tech CSBS I Year, I Sem</p>
+        <p>Web Technology Lab (30261107) | MITS Gwalior</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
